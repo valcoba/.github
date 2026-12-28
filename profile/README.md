@@ -5,6 +5,7 @@ We are a small team from Switzerland and build SAP interfaces every day. The too
 | Tool | What it does |
 | --- | --- |
 | [Valcoba Integration Kit](https://github.com/valcoba/valcoba-integration-kit) | Error mails and logging for SAP Cloud Integration, without SAP Cloud ALM. 25 errors, one mail. |
+| [Valcoba CPI Logging](https://github.com/valcoba/valcoba-cpi-logging) | See payload, errors and business keys in the monitoring. Hides sensitive fields and switches itself off. |
 | [CPI Groovy Tester](https://github.com/valcoba/v-cpi-groovy-tester) | Run and debug the Groovy scripts of your integration flows on your own computer, without a tenant. |
 
 More tools are on the way.
