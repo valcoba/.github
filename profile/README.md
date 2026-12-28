@@ -1,0 +1,18 @@
+# Valcoba: tools for SAP Integration Suite
+
+We are a small team from Switzerland and build SAP interfaces every day. The tools that help us in our projects are here, so that you can use them too.
+
+| Tool | What it does |
+| --- | --- |
+| [Valcoba Integration Kit](https://github.com/valcoba/valcoba-integration-kit) | Error mails and logging for SAP Cloud Integration, without SAP Cloud ALM. 25 errors, one mail. |
+| [CPI Groovy Tester](https://github.com/valcoba/v-cpi-groovy-tester) | Run and debug the Groovy scripts of your integration flows on your own computer, without a tenant. |
+
+More tools are on the way.
+
+## Questions or ideas?
+
+Open an issue in the repository of the tool, or write to sap.services@valcoba.com. German and English are both fine.
+
+You are moving from SAP PI/PO to SAP Integration Suite, or need someone for your interfaces? That is our daily work: [valcoba.com](https://valcoba.com)
+
+<sub>SAP and SAP Integration Suite are trademarks or registered trademarks of SAP SE. Valcoba AG is not affiliated with SAP SE.</sub>
