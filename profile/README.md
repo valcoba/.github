@@ -6,9 +6,13 @@ We are a small team from Switzerland and build SAP interfaces every day. The too
 | --- | --- |
 | [Valcoba Integration Kit](https://github.com/valcoba/valcoba-integration-kit) | Error mails and logging for SAP Cloud Integration, without SAP Cloud ALM. 25 errors, one mail. |
 | [Valcoba CPI Logging](https://github.com/valcoba/valcoba-cpi-logging) | See payload, errors and business keys in the monitoring. Hides sensitive fields and switches itself off. |
+| [Valcoba CPI Routing](https://github.com/valcoba/valcoba-cpi-routing) | One entry for all IDocs and one for all ABAP proxies. For a new interface, the connection in SAP stays as it is. |
+| [Valcoba CPI Store and Forward](https://github.com/valcoba/valcoba-cpi-store-and-forward) | The receiver is down? Messages are stored, sent again later and parked if nothing helps. |
+| [Valcoba CPI SMB](https://github.com/valcoba/valcoba-cpi-smb) | Reports files on Windows shares that nobody picks up. |
+| [vMLLP](https://github.com/valcoba/vmllp) | HL7 v2 adapter for hospital and laboratory systems. Source code only, still a proof of concept. |
 | [CPI Groovy Tester](https://github.com/valcoba/v-cpi-groovy-tester) | Run and debug the Groovy scripts of your integration flows on your own computer, without a tenant. |
 
-More tools are on the way.
+Please test the tools in your own system before productive use.
 
 ## Questions or ideas?
 
