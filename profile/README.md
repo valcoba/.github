@@ -1,6 +1,6 @@
-# Valcoba: tools for SAP Integration Suite
+# vTools by Valcoba: free tools for SAP Integration Suite
 
-We are a small team from Switzerland and build SAP interfaces every day. The tools that help us in our projects are here, so that you can use them too.
+We are a small team from Switzerland and build SAP interfaces every day. The tools that help us in our projects are here under the name **vTools**, free and open source, so that you can use them too.
 
 | Tool | What it does |
 | --- | --- |
@@ -14,7 +14,7 @@ We are a small team from Switzerland and build SAP interfaces every day. The too
 
 Please test the tools in your own system before productive use.
 
-Not sure which tool fits? See the overview on our website in [English](https://valcoba.com/en/products/free-tools) or [German](https://valcoba.com/produkte/kostenlose-tools).
+Not sure which tool fits? See the overview on our website in [English](https://valcoba.com/en/products/vtools) or [German](https://valcoba.com/produkte/vtools).
 
 ## Questions or ideas?
 
