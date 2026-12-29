@@ -14,6 +14,8 @@ We are a small team from Switzerland and build SAP interfaces every day. The too
 
 Please test the tools in your own system before productive use.
 
+Not sure which tool fits? See the overview on our website in [English](https://valcoba.com/en/products/free-tools) or [German](https://valcoba.com/produkte/kostenlose-tools).
+
 ## Questions or ideas?
 
 Open an issue in the repository of the tool, or write to sap.services@valcoba.com. German and English are both fine.
